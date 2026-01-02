@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="DataTypes/DataTypes.csproj" />
+  <Project Path="FirstProject/FirstProject.csproj" />
+  <Project Path="Input/Input.csproj" />
+  <Project Path="SolveChallenge2/SolveChallenge2.csproj" />
+</Solution>
